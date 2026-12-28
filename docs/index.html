@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="GOG版 Avernum 2 クラシック版の日本語化パッチ。対応バージョン、導入方法、日本語表示のスクリーンショット。">
+<title>Avernum 2 クラシック版 日本語化パッチ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav class="wrap" aria-label="ページ内ナビゲーション">
+<a class="brand" href="./">Avernum 2</a>
+<div><a href="#screenshots">スクリーンショット</a><a href="https://github.com/zarame0141/Avernum-2-Classic-JP">GitHub</a></div>
+</nav></header>
+<main class="wrap">
+<section class="intro" aria-labelledby="title">
+<div>
+<h1 id="title">Avernum 2<span>クラシック版 日本語化パッチ</span></h1>
+<p class="support">GOG『Avernum: The Complete Saga』収録<br>Windows 32 ビット版 1.0.1.0 対応</p>
+<p class="scope">リメイク版『Avernum 2: Crystal Souls』は対象外です。</p>
+<div class="actions"><a class="button" href="https://github.com/zarame0141/Avernum-2-Classic-JP/releases/download/v0.2.0/Avernum2JP-GOG-1.0.1.0.zip">日本語化パッチ v0.2.0 をダウンロード</a><a href="https://github.com/zarame0141/Avernum-2-Classic-JP/releases/tag/v0.2.0">リリースノート</a></div>
+</div>
+<figure><img src="screenshots/title.png" alt="新しく始める、セーブを読み込むなどのボタンが日本語になった Avernum 2 のタイトル画面" width="798" height="598"><figcaption>日本語化後のタイトル画面</figcaption></figure>
+</section>
+<section class="overview" aria-label="ゲームとパッチの紹介">
+<div><h2>ゲーム紹介</h2>
+<p>Spiderweb Software が手がけた、パーティー制のファンタジーRPGです。地上の帝国が地下世界アヴァーナムへ侵攻するなか、冒険者たちは砦や洞窟を巡り、地下に暮らすヴァーナタイとの協力を探ります。町で情報を集め、探索とターン制の戦闘を通じて、地下世界の行く末に関わっていきます。</p>
+<p><a href="https://www.gog.com/en/game/avernum_the_complete_saga">GOG で『Avernum: The Complete Saga』を見る</a></p></div>
+<div><h2>日本語化パッチ</h2>
+<p>メニュー、会話、選択肢、地名、アイテム名などの表示を日本語化する非公式パッチです。PLaMo 3 Translate 2B GGUF で下訳し、Gemma 4 E4B で校正したあと、用語や一部の画面表示を調整しました。</p>
+<p>一部の画像文字、WinHelp、外部マップ、動的な表示には英語が残ります。全場面、全ホットキー、セーブとロードの動作は未検証です。</p></div>
+</section>
+<section id="screenshots" class="gallery">
+<h2>スクリーンショット</h2>
+<div class="gallery-grid">
+<figure><a href="screenshots/title.png"><img src="screenshots/title.png" alt="日本語化したタイトル画面" width="798" height="598" loading="lazy"></a><figcaption>タイトル画面</figcaption></figure>
+<figure><a href="screenshots/party.png"><img src="screenshots/party.png" alt="職業を変更、名前を変更、能力を編集と日本語で表示された4人のパーティー作成画面" width="798" height="598" loading="lazy"></a><figcaption>パーティー作成画面</figcaption></figure>
+</div></section>
+<section class="install"><h2>導入方法</h2><ol>
+<li>ゲームを終了します。旧パッチを使っている場合は、その <code>dsound.dll</code> と <code>Avernum2JP</code> を別の場所に退避します。</li>
+<li>ダウンロードした ZIP を展開し、<code>dsound.dll</code> と <code>Avernum2JP</code> フォルダーを <code>Avernum 2.exe</code> と同じ場所に置きます。</li>
+<li>ゲームを通常どおり起動します。プレイ時にネット接続や翻訳モデルは不要です。</li>
+</ol><p>英語に戻すには、ゲームを終了して追加した2点を取り除いてください。</p></section>
+</main>
+<footer><div class="wrap"><p>ゲーム・スクリーンショット © Spiderweb Software および各権利者。ゲーム本体は別途必要です。</p><p>フォントは Noto Sans JP（SIL Open Font License 1.1）。</p></div></footer>
+</body></html>
